@@ -13,7 +13,6 @@ Sample test scripts have been written to execute test scripts across the three p
 * **Download Maven** from [here](https://maven.apache.org/download.cgi)  
 * **Download and install Appium** from [here](https://appium.io/)  
 * **Download and install PDAnet** for Desktop from [here](http://pdanet.co/a/) and PDAnet in Device from Google Play Store.
-* **Android SDK** from [here](https://developer.android.com/studio/index.html) 
 * **actiTIME Application** from [here](https://www.actitime.com/download.php) 
 
 ---
